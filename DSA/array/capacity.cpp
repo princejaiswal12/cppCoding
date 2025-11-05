@@ -1,0 +1,39 @@
+#include<iostream>
+#include<vector>
+using namespace std;
+ 
+int main(){
+    vector<int> v; //you need not to mention the size
+    // inserting or input do not use []
+     
+    v.push_back(6);
+    v.push_back(5); 
+    v.push_back(7); 
+    v.push_back(8); 
+    v.push_back(6);
+    v.push_back(5); 
+    v.push_back(7); 
+    v.push_back(8); 
+    v.push_back(6);
+    v.push_back(5); 
+    v.push_back(7); 
+    v.push_back(8); 
+
+    cout<<"size is : "<<v.size()<<endl;
+    cout<<"capacity is : "<<v.capacity()<<endl;
+
+    v.pop_back();
+    v.pop_back();
+    v.pop_back();
+    v.pop_back();
+    v.pop_back();
+    v.pop_back();
+
+    cout<<"size is : "<<v.size()<<endl;
+    cout<<"capacity is : "<<v.capacity()<<endl;
+    for(int i = 0; i < v.size(); i++)
+    {
+        cout<<v[i]<<" ";
+    }
+    cout<<endl;
+}
